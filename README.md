@@ -21,8 +21,8 @@ Update files for the **test** version of our plugins for Blade & Soul NEO.
 
 ## Problems?
 
-Type `/idc` in the game chat to see the status. Then send us `IDC.log` from
-`Documents\BnS\HappyLittleHelpers\IDC`.
+Type `/idc` in the game chat to see the status.\
+Then send us `IDC.log` from `Documents\BnS\HappyLittleHelpers\IDC`.
 
 Please only use DLLs you got from us. Copies from other places are not checked by us.
 
