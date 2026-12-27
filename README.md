@@ -4,7 +4,7 @@ Update files for the **test** version of our plugins for Blade & Soul NEO.
 
 | Plugin | Status |
 |---|---|
-| **Skilled** | Coming soon |
+| **Skilled** | Test 6.0.0.50 |
 | **IDC** | Coming soon |
 
 **This is a test version.** Something may not work yet. Please tell us what you did when it happened.
