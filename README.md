@@ -4,7 +4,8 @@ Update files for the **test** version of our plugins for Blade & Soul NEO.
 
 | Plugin | Status |
 |---|---|
-| **IDC** | Test |
+| **Skilled** | Coming soon |
+| **IDC** | Coming soon |
 
 **This is a test version.** Something may not work yet. Please tell us what you did when it happened.
 
@@ -20,6 +21,9 @@ Update files for the **test** version of our plugins for Blade & Soul NEO.
 - If a new version does not start, the last working one is used again.
 
 ## Problems?
+
+Type `/skilled` in the game chat to see the status of all features.\
+Then send us `skilled.log` from `Documents\BnS\HappyLittleHelpers\Skilled`.
 
 Type `/idc` in the game chat to see the status.\
 Then send us `IDC.log` from `Documents\BnS\HappyLittleHelpers\IDC`.
