@@ -2,7 +2,7 @@
   "channels": ["test"],
   "plugin": "idc",
   "format": "bns-signatures",
-  "version": "2026-12-27.3",
+  "version": "2026-12-27.2",
   "settings": { "max_hits": 16 },
   "foreign_commands": [ "/hk", "/hk-on", "/hk-off", "/hk-aliaslist", "/hk-aliaslist-all", "/hk-items", "/hk-test", "/hk-log2", "/log2", "/log", "/log-pc", "/log-npc", "/log-pet", "/skilllog", "/base", "/parent", "/search", "/itemsearch", "/cat", "/peta", "/swap", "/swap-toggle", "/swap-log", "/swap-debug", "/xml", "/priority", "/preset", "/skill", "/relic", "/insignia", "/insig", "/unity", "/slate", "/pslog" ],
   "targets": [
