@@ -1,7 +1,7 @@
 HLH-MODULES 1
-version=2026-12-27.175612
+version=2026-12-28.023531
 dll=Skilled
 channel=test
-notes=Skilled 6.0.0.50
+notes=Skilled 6.0.0.51
 minbase=6.0.0.50
-module=skilled_core|6.0.0.50|skilled_core_6.0.0.50.dll|798c814081037189d2882be2773c05bbb0b5a916e9ecdb16b4394512321df3e9|5897728|1|free
+module=skilled_core|6.0.0.51|skilled_core_6.0.0.51.dll|5ea8081121b4ba9cd318374555fbb62b5460344add64192e4438770c510e2ea8|5980672|1|free
