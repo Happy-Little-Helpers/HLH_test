@@ -1,7 +1,7 @@
 HLH-MODULES 1
-version=2026-12-28.023655
+version=2026-12-27.175718
 dll=IDC
 channel=test
-notes=IDC 6.0.0.51
+notes=IDC 6.0.0.50
 minbase=6.0.0.50
-module=idc_core|6.0.0.51|idc_core_6.0.0.51.dll|38541d3c3ee72e8124de4f2a7ec191e0a3d289e17645a818a39eec9816c461e3|6172672|1|free
+module=idc_core|6.0.0.50|idc_core_6.0.0.50.dll|fe1baefe0f33f2e09046eb7823f6646cbada3e7c20fa19804688eaab16cc872a|6073856|1|free
